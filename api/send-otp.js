@@ -18,7 +18,7 @@ export default async function handler(req, res) {
   }
 
   try {
-    const response = await fetch('https://brevo.com', {
+    const response = await fetch("https://" + "https://brevo.com", {
       method: 'POST',
       headers: {
         'accept': 'application/json',
